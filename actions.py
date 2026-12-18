@@ -320,7 +320,7 @@ def display_items_table(df):
         gap: 12px; margin-bottom: 12px; flex-wrap: wrap;
     }
     .search-box {
-        padding: 9px 12px; width: 260px; max-width: 100%;
+        padding: 9px 12px; width: 260px; max-width: 40%;
         border: 1px solid #d6dce5; border-radius: 7px;
         font-size: 13px; outline: none;
     }
@@ -384,7 +384,7 @@ def display_items_table(df):
     }
     @media (max-width: 600px) {
         .toolbar { align-items: stretch; }
-        .search-box { width: 100%; }
+        .search-box { width: 40%; }
         .right-tools { justify-content: flex-end; }
         th, td { padding-left: 8px; padding-right: 8px; }
     }
