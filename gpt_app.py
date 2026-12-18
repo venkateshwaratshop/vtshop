@@ -142,11 +142,11 @@ section[data-testid="stSidebar"] [data-testid="stRadio"] label {
     padding: 22px 15px;
     border-radius: 8px;
     color: white;
-    min-height: 120px;
+    min-height: 100px;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
+    gap: 10px;
     box-shadow: 0 5px 12px #765a3033;
     border: 2px solid #ffffff55;
 }
@@ -206,7 +206,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     border: 2px solid #d5ad6c;
     border-radius: 16px;
     box-shadow: 0 4px 10px #65432120;
-    min-height: 175px;
+    min-height: 90px;
 }
 
 .address-heading {
@@ -220,7 +220,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 .address-text {
     color: #46331e;
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.25;
 }
 
 /* Footer */
