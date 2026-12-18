@@ -512,13 +512,13 @@ with col5:
     <div class="address-card">
         <div class="address-heading"> Shop Address</div>
         <div class="address-text">
-            KK Nagar (Opposite to EB Office),<br>
-            ABC Cote,<br>
-            Chennai,<br>
-            Tamil Nadu - 600004
+            BRG Madepalli (Opposite to EB Office),<br>
+            Bargur,<br>
+            Krishnagiri,<br>
+            Tamil Nadu - 635 104
             <br><br>
             <b>☎ Contact Number:</b><br>
-            +91 98421 09087
+            +91 9655545571
         </div>
     </div>
     """, unsafe_allow_html=True)
