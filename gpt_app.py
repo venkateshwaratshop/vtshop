@@ -142,11 +142,12 @@ section[data-testid="stSidebar"] [data-testid="stRadio"] label {
     padding: 22px 15px;
     border-radius: 8px;
     color: white;
-    min-height: 120px;
+    min-height: 100%;
+    min-width: 100%
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
+    gap: 20%;
     box-shadow: 0 5px 12px #765a3033;
     border: 2px solid #ffffff55;
 }
