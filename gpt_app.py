@@ -259,7 +259,7 @@ div[data-testid="column"] {
 }
 
 /* Allow horizontal scrolling on small devices */
-@media (max-width: 768px) {
+@media (max-width: 100%) {
     .block-container {
         padding-left: 8px;
         padding-right: 8px;
@@ -271,21 +271,21 @@ div[data-testid="column"] {
     }
 
     div[data-testid="column"] {
-        min-width: 230px !important;
+        min-width: 50% !important;
         flex: 1 0 0% !important;
     }
 
     .status-card {
         padding: 14px 8px;
-        min-height: 105px;
+        min-height: 100%
     }
 
     .status-icon {
-        font-size: 28px;
+        font-size: 48px;
     }
 
     .status-label {
-        font-size: 13px;
+        font-size: 15px;
     }
 
     .shop-tagline {
@@ -504,7 +504,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-col5, col6 = st.columns([0.5,0.5])
+col5, col6 ,col7, col8 = st.columns([0.5,0.5,0.5,0.5])
 
 with col5:
 
