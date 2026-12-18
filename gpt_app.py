@@ -280,6 +280,7 @@ div[data-testid="column"] {
     .status-card {
         padding: 14px 8px;
         min-height: 100%
+        max-width: 50%
     }
 
     .status-icon {
