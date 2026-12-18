@@ -259,7 +259,7 @@ div[data-testid="column"] {
 }
 
 /* Allow horizontal scrolling on small devices */
-@media (max-width: 100%) {
+@media (max-width: 50%) {
     .block-container {
         padding-left: 8px;
         padding-right: 8px;
