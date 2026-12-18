@@ -143,6 +143,7 @@ section[data-testid="stSidebar"] [data-testid="stRadio"] label {
     border-radius: 8px;
     color: white;
     min-height: 100px;
+    max-width: 50%
     display: flex;
     align-items: center;
     justify-content: center;
@@ -207,6 +208,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     border-radius: 16px;
     box-shadow: 0 4px 10px #65432120;
     min-height: 90px;
+    max-width: 50%
 }
 
 .address-heading {
