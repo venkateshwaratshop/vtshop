@@ -507,7 +507,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-col5, col6 ,col7, col8 = st.columns([0.5,0.5,0.5,0.5])
+col5, col6= st.columns([0.5,0.5])
 
 with col5:
 
