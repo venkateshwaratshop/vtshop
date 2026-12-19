@@ -261,7 +261,7 @@ div[data-testid="column"] {
 }
 
 /* Allow horizontal scrolling on small devices */
-@media (max-width: 50%) {
+@media (max-width: 100%) {
     .block-container {
         padding-left: 8px;
         padding-right: 8px;
@@ -279,8 +279,8 @@ div[data-testid="column"] {
 
     .status-card {
         padding: 14px 8px;
-        min-height: 100%
-        max-width: 50%
+        min-height: 95%;
+        max-width: 100%;
     }
 
     .status-icon {
@@ -296,7 +296,7 @@ div[data-testid="column"] {
     }
 
     .address-card {
-        padding: 14px;
+        padding: 16px;
     }
 }
 </style>
