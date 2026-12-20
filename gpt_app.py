@@ -446,7 +446,7 @@ div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
 </style>
 """, unsafe_allow_html=True)
 
-col1, col2 = st.columns(2)
+col1, col2 = st.columns([0.65,0.35])
 
 with col1:
     st.markdown(f"""
