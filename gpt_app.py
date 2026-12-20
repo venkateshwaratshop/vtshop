@@ -261,6 +261,33 @@ div[data-testid="column"] {
     min-width: 0 !important;
 }
 
+.ad-container {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: #e8edf2;
+    padding: 12px 0;
+    border-radius: 8px;
+}
+
+.ad-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-ad 15s linear infinite;
+    color: #263746;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@keyframes scroll-ad {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
 /* Allow horizontal scrolling on small devices */
 @media (max-width: 100%) {
     .block-container {
@@ -387,28 +414,6 @@ next_color = "red" if is_open else "green"
 # -----------------------------------
 # STATUS CARDS
 # -----------------------------------
-col1, col2 = st.columns([7,3])
-
-#with col1:
-st.markdown(f"""
-<div class="status-card {current_color}">
-        <div class="status-icon">☕</div>
-        <div>
-            <div class="status-label">Currently</div>
-            <div class="status-value">{html.escape(current_status)}</div>
-        </div>
-    </div>
-<div class="status-card {next_color}">
-        <div class="status-icon">◷</div>
-        <div>
-            <div class="status-label">{html.escape(next_label)}</div>
-            <div class="status-value">{html.escape(next_value)}</div>
-        </div>
-    </div>""", unsafe_allow_html=True)
-
-st.write("")
-
-
 st.markdown("""
 <style>
 
@@ -460,7 +465,19 @@ with col2:
             <div class="status-value">{html.escape(next_value)}</div>
         </div>
     </div>""", unsafe_allow_html=True)
+    
+st.write("")
 
+# -----------------------------------
+# ADVERTISEMENT PAGES
+# -----------------------------------
+st.markdown(f"""<div class="ad-container">
+    <div class="ad-text">
+        📢 Special Announcement! | New Schedule Available |
+        Check the Latest Updates | Thank You for Visiting!
+    </div>
+</div>
+""", unsafe_allow_html=True)
 
 # -----------------------------------
 # ADMIN PAGES
