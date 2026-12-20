@@ -398,7 +398,6 @@ st.markdown("""
 cs = a.load_cstatus()
 
 if cs is None or cs.empty:
-    st.write("")    
     st.error("Shop status is currently unavailable.")
     st.stop()
 
@@ -479,7 +478,7 @@ st.markdown(f"""<div class="ad-container">
     </div>
 </div>
 """, unsafe_allow_html=True)
-
+st.write("")
 # -----------------------------------
 # ADMIN PAGES
 # -----------------------------------
@@ -504,7 +503,6 @@ else:
     if page == "Dashboard":
 
         if is_open:
-
             df1 = a.load_items("items")
             df2 = a.load_items("oitems")
 
@@ -520,8 +518,6 @@ else:
             a.display_items_table(df2)
 
         else:
-
-            st.write("")
             st.warning("The shop is currently closed. Please visit again!")
 
             df4 = a.load_items("items")
