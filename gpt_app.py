@@ -398,6 +398,7 @@ st.markdown("""
 cs = a.load_cstatus()
 
 if cs is None or cs.empty:
+    st.write()    
     st.error("Shop status is currently unavailable.")
     st.stop()
 
