@@ -145,6 +145,7 @@ section[data-testid="stSidebar"] [data-testid="stRadio"] label {
     min-height: 100px;
     max-width: 50%;
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
     gap: 10px;
