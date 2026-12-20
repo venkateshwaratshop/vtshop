@@ -536,7 +536,7 @@ def display_items_stable(df):
         gap: 12px; margin-bottom: 12px; flex-wrap: wrap;
     }
     .search-box {
-        padding: 9px 12px; width: 260px; max-width: 100%;
+        padding: 9px 12px; width: 260px; max-width: 40%;
         border: 1px solid #d6dce5; border-radius: 7px;
         font-size: 13px; outline: none;
     }
@@ -751,7 +751,7 @@ def display_items_only(df):
         gap: 12px; margin-bottom: 12px; flex-wrap: wrap;
     }
     .search-box {
-        padding: 9px 12px; width: 260px; max-width: 100%;
+        padding: 9px 12px; width: 260px; max-width: 40%;
         border: 1px solid #d6dce5; border-radius: 7px;
         font-size: 13px; outline: none;
     }
