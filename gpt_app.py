@@ -143,7 +143,7 @@ section[data-testid="stSidebar"] [data-testid="stRadio"] label {
     border-radius: 8px;
     color: white;
     min-height: 100px;
-    max-width: 50%;
+    max-width: 100%;
     display: flex;
     flex-direction: row;
     align-items: center;
