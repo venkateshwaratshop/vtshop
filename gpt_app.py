@@ -209,7 +209,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     border-radius: 16px;
     box-shadow: 0 4px 10px #65432120;
     min-height: 90px;
-    max-width: 50%
+    max-width: 100%
 }
 
 .address-heading {
