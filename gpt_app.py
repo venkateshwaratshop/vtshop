@@ -408,6 +408,52 @@ st.markdown(f"""
 
 st.write("")
 
+
+st.markdown("""
+<style>
+
+/* Keep two columns side by side */
+div[data-testid="stHorizontalBlock"] {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 10px !important;
+}
+
+/* Ensure both columns remain visible */
+div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
+    min-width: 0 !important;
+    flex: 1 1 0% !important;
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 768px) {
+    div[data-testid="stHorizontalBlock"] {
+        flex-wrap: nowrap !important;
+        gap: 5px !important;
+    }
+
+    div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
+        min-width: 0 !important;
+    }
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.subheader("Content 1")
+    st.write("First content")
+    st.dataframe(df1, use_container_width=True)
+
+with col2:
+    st.subheader("Content 2")
+    st.write("Second content")
+    st.dataframe(df2, use_container_width=True)
+
+
 # -----------------------------------
 # ADMIN PAGES
 # -----------------------------------
