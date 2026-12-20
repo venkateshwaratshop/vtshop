@@ -521,6 +521,7 @@ else:
 
         else:
 
+            st.write("")
             st.warning("The shop is currently closed. Please visit again!")
 
             df4 = a.load_items("items")
