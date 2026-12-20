@@ -143,7 +143,7 @@ section[data-testid="stSidebar"] [data-testid="stRadio"] label {
     border-radius: 8px;
     color: white;
     min-height: 100px;
-    max-width: 100%;
+    max-width: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -397,15 +397,13 @@ st.markdown(f"""
             <div class="status-value">{html.escape(current_status)}</div>
         </div>
     </div>
-    
-    <div class="status-card {next_color}">
+<div class="status-card {next_color}">
         <div class="status-icon">◷</div>
         <div>
             <div class="status-label">{html.escape(next_label)}</div>
             <div class="status-value">{html.escape(next_value)}</div>
         </div>
-    </div>
-    """, unsafe_allow_html=True)
+    </div>""", unsafe_allow_html=True)
 
 st.write("")
 
