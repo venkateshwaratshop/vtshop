@@ -273,7 +273,7 @@ div[data-testid="column"] {
     }
 
     div[data-testid="column"] {
-        min-width: 50% !important;
+        min-width: 100% !important;
         flex: 1 0 0% !important;
     }
 
@@ -397,10 +397,7 @@ st.markdown(f"""
             <div class="status-value">{html.escape(current_status)}</div>
         </div>
     </div>
-    """, unsafe_allow_html=True)
-
-#with col2:
-st.markdown(f"""
+    
     <div class="status-card {next_color}">
         <div class="status-icon">◷</div>
         <div>
