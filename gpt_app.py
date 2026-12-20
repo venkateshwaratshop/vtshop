@@ -388,9 +388,9 @@ next_color = "red" if is_open else "green"
 # -----------------------------------
 col1, col2 = st.columns([7,3])
 
-with col1:
-    st.markdown(f"""
-    <div class="status-card {current_color}">
+#with col1:
+st.markdown(f"""
+<div class="status-card {current_color}">
         <div class="status-icon">☕</div>
         <div>
             <div class="status-label">Currently</div>
@@ -399,8 +399,8 @@ with col1:
     </div>
     """, unsafe_allow_html=True)
 
-with col2:
-    st.markdown(f"""
+#with col2:
+st.markdown(f"""
     <div class="status-card {next_color}">
         <div class="status-icon">◷</div>
         <div>
