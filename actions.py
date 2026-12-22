@@ -146,7 +146,7 @@ def load_ad():
             SELECT
                 id,
                 content AS `S.No`,
-                status AS Status,
+                status AS `Status`,
             FROM ad
             ORDER BY id DESC
         """
