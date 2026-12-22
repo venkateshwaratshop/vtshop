@@ -471,14 +471,9 @@ st.write("")
 # -----------------------------------
 # ADVERTISEMENT PAGES
 # -----------------------------------
-st.markdown(f"""<div class="ad-container">
-    <div class="ad-text">
-        📢 Special Announcement! | New Schedule Available |
-        Check the Latest Updates | Thank You for Visiting!
-    </div>
-</div>
-""", unsafe_allow_html=True)
+a.display_ad()
 st.write("")
+
 # -----------------------------------
 # ADMIN PAGES
 # -----------------------------------
