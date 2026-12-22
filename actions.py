@@ -943,7 +943,7 @@ def display_items_only(df):
 
 def display_ad():
     df = load_ad()
-    if df:
+    if df is not None and not df.empty:
         st.markdown(f"""<div class="ad-container">
             <div class="ad-text">
               📢 Special Announcement! | New Schedule Available |
