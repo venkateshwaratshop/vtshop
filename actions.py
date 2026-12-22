@@ -134,6 +134,32 @@ def load_cstatus():
     finally:
         conn.close()
 
+def load_ad():
+    conn = db.get_db_connection()
+    if conn is None:
+        return pd.DataFrame(
+            columns=["id", "Content", "Status"]
+        )
+
+    try:
+        query = f"""
+            SELECT
+                id,
+                content AS `S.No`,
+                status AS Status,
+            FROM ad
+            ORDER BY id DESC
+        """
+        return pd.read_sql(query, conn)
+    except Exception as exc:
+        st.error(f"Could not load records: {exc}")
+        time.sleep(2)
+        return pd.DataFrame(
+            columns=["id", "Content", "Status"]
+        )
+    finally:
+        conn.close()
+
 def update_selected_status(tname,record_ids, new_status):
     if not record_ids:
         return
@@ -915,6 +941,18 @@ def display_items_only(df):
     height = 105 + (len(view_df) * 40)
     components.html(html_code, height=height, scrolling=False)
 
+def display_ad():
+    df = load_ad()
+    if df:
+        st.markdown(f"""<div class="ad-container">
+            <div class="ad-text">
+              📢 Special Announcement! | New Schedule Available |
+              Check the Latest Updates | Thank You for Visiting!
+            </div>
+        </div>
+        """, unsafe_allow_html=True)
+        st.write("")
+        
 def feedback_form():
     with st.form("feedback_form"):
         name = st.text_input("Your Name",required=True)
