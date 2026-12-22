@@ -146,9 +146,10 @@ def load_ad():
             SELECT
                 id,
                 content AS `S.No`,
-                status AS `Status`,
+                status AS `Status`
             FROM ad
             ORDER BY id DESC
+            LIMIT 1
         """
         return pd.read_sql(query, conn)
     except Exception as exc:
