@@ -947,7 +947,7 @@ def display_ad():
     if df is not None and not df.empty:
         st.markdown(f"""<div class="ad-container">
             <div class="ad-text">
-            {df['Content'][0]}
+            {df.iloc[0,1]}
             </div>
         </div>
         """, unsafe_allow_html=True)
