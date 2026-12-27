@@ -18,8 +18,8 @@ st.markdown("""
 
 /* Hide Streamlit Main Menu */
 #MainMenu {
-    visibility: hidden;
-}
+   # visibility: hidden;
+#}
 
 /* Hide Deploy button */
 .stDeployButton {
