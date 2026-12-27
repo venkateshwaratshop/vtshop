@@ -13,6 +13,31 @@ st.set_page_config(
     page_icon="☕",
     layout="wide"
 )
+st.markdown("""
+<style>
+
+/* Hide Streamlit Main Menu */
+#MainMenu {
+    visibility: hidden;
+}
+
+/* Hide Deploy button */
+.stDeployButton {
+    display: none;
+}
+
+/* Hide Header */
+header {
+    visibility: hidden;
+}
+
+/* Hide Footer */
+footer {
+    visibility: hidden;
+}
+
+</style>
+""", unsafe_allow_html=True)
 
 # -----------------------------------
 # SHOP CONFIGURATION
